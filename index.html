@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Roast My Friend | Dark Edition</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="particles"></div>
+
+    <!-- WELCOME SCREEN -->
+
+    <section id="welcomeScreen" class="screen welcome">
+
+        <div class="welcome-content">
+
+            <p class="intro-text">WELCOME TO THE DARK SIDE</p>
+
+            <h1>
+                ROAST<br>
+                <span>MY FRIEND</span>
+            </h1>
+
+            <p class="tagline">
+                NO MERCY. NO FILTERS. JUST PURE VIOLENCE.
+            </p>
+
+            <div class="anime-character">
+                <div class="character-glow">☠</div>
+            </div>
+
+            <button id="enterBtn" class="enter-btn" type="button">
+    ENTER THE ROAST ZONE →
+</button>
+
+            <p class="warning">
+                ⚠ FRIENDSHIPS MAY NOT SURVIVE
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <section id="mainScreen" class="screen dashboard hidden">
+
+        <header class="navbar">
+
+            <div class="brand">ROAST<span>ZONE.</span></div>
+
+            <div class="status">● CHAOS MODE ACTIVE</div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <p class="intro-text">THE ROAST MASTER AWAITS</p>
+
+            <h1>WHO'S THE <span>VICTIM?</span></h1>
+
+            <p class="tagline">
+                Choose your target. Prepare your revenge.
+            </p>
+
+
+            <div class="form-box">
+
+                <form id="roastForm">
+
+                    <label>VICTIM'S NAME</label>
+
+                    <input
+                        type="text"
+                        id="friendName"
+                        placeholder="Enter name..."
+                        required
+                    >
+
+                    <label>DESCRIBE THEIR PERSONALITY</label>
+
+                    <textarea
+                        id="friendDetails"
+                        placeholder="Lazy, dramatic, always late..."
+                        required
+                    ></textarea>
+
+
+                    <label>SELECT YOUR LEVEL OF DESTRUCTION</label>
+
+                    <div class="categories">
+
+                        <label class="category">
+                            <input type="radio" name="category" value="friendly" checked>
+                            <span>😇 FRIENDLY</span>
+                        </label>
+
+                        <label class="category">
+                            <input type="radio" name="category" value="savage">
+                            <span>🔥 SAVAGE</span>
+                        </label>
+
+                        <label class="category">
+                            <input type="radio" name="category" value="dark">
+                            <span>💀 DARK HUMOR</span>
+                        </label>
+
+                        <label class="category">
+                            <input type="radio" name="category" value="academic">
+                            <span>📚 ACADEMIC</span>
+                        </label>
+
+                    </div>
+
+
+                    <button type="submit" id="generateBtn">
+                        UNLEASH THE ROAST 🔥
+                    </button>
+
+                </form>
+
+
+                <div id="result" class="result hidden">
+
+                    <h2>YOUR FRIEND GOT COOKED 💀</h2>
+
+                    <div class="roast-card" id="roastCard">
+
+                        <p id="roastText"></p>
+
+                    </div>
+
+                    <button type="button" id="againBtn">
+                        ANOTHER ROAST ↻
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            ROASTZONE © 2026 | FRIENDSHIP IS TEMPORARY.
+        </footer>
+
+    </section>
+
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
